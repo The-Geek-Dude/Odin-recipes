@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+body {
+    display: flex;
+    flex-direction: column;
+    font-family: 'Inter', sans-serif;
+    min-height: 100vh;
+    flex: 1;
+    margin: 0;
+}
+
+.header {
+    display: flex;
+    flex-direction: row;
+    font-size: 48px;
+    background-color: #889063;
+    padding: 16px;
+    gap: 16px;
+}
+.content {
+    display: flex;
+    background-color: #FFE7BD;
+    flex: 1;
+    flex-direction: column;
+    padding: 16px;
+}
+.content .description {
+    display: flex;
+    max-width: 500px;
+    font-size: 24px;
+    padding: 16px;
+    background-color: #818d4b52;
+    border-radius: 8px;
+}
+
+.recipes-m {
+    display: flex;
+    flex-direction: column;
+    font-size: 24px;
+    background-color: #818d4b52;
+    max-width: 450px;
+    border-radius: 8px;
+    padding: 16px;
+}
+.recipes-m h2 {
+    display: flex;
+    justify-content: center;
+}
+
+.footer {
+    display: flex;
+    background-color: #354024;
+    color: white;
+    justify-content: center;
+}
+
+a {
+    text-decoration: none;
+    color: #354024;
+}
+
+a:hover{
+    color: #889063;
+    text-decoration: underline;
+}
